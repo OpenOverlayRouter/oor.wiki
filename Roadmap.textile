@@ -4,6 +4,7 @@
 |<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:orange}ONGOING* |<. Veena did some coding, have to see what we can use. |
 |<. Map versioning |=. D |<. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
 |<. Map-Notify |=. C |<. Albert L. |=. Medium |=. Jan. 2012|=. *{color:red}ONGOING* |<. |
+|<. Testing |=. D+C |<. Albert L. |=. Medium |=. TBD |=. *{color:red}ONGOING* |<. |
 |<. Documentation |=. U |<. |=. Medium |=. TBD |=. *{color:red}TODO* |<. Docbook -> HTML |
 |<. Loglevel cleanup |=. U |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. There is no system currently in place for deciding the loglevel to use. Need to discuss which messages go into which severity level |
 |<. Binary package repositories |=. U |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. Create Ubuntu PPA, Gentoo ebuild overlay, etc. |
