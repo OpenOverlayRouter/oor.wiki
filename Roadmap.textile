@@ -1,21 +1,21 @@
 {background:#ddd}. |_. Item |_. Area* |_. Assignee(s) |_. Priority |_. ETA |_. Status |_. Comments |
-|&lt;. IPv6-in-IPv4 Encapsulation |=. D+C |&lt;. Chris, Pranathi, Lori |=. High |=. Nov. 2011 |=. *{color:orange}TESTING* |&lt;. Control plane implementation needs testing. |
-|&lt;. NAT traversal |=. D+C |&lt;. Alberto R. |=. High |=. Feb. 2012|=. *{color:red}ONGOING* |&lt;. Waiting for spec to become available. |
-|&lt;. Key management |=. D+C |&lt;. Chris, Lori |=. High |=. TBD|=. *{color:orange}ONGOING* |&lt;. Veena did some coding, have to see what we can use. |
-|&lt;. Map versioning |=. D |&lt;. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. xTR support for map versioning; Note: map versioning can solve the &quot;when to stop sending SMR&quot; problem |
-|&lt;. Map-Notify |=. C |&lt;. Albert L. |=. Medium |=. Jan. 2012|=. *{color:red}ONGOING* |&lt;. |
-|&lt;. Documentation |=. U |&lt;. |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. Docbook -&gt; HTML |
-|&lt;. Loglevel cleanup |=. U |&lt;. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. There is no system currently in place for deciding the loglevel to use. Need to discuss which messages go into which severity level |
-|&lt;. Binary package repositories |=. U |&lt;. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. Create Ubuntu PPA, Gentoo ebuild overlay, etc. |
-|&lt;. Merge kernel modules |=. D |&lt;. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. No need to have two separate modules. Also, avoid hardcoded information |
-|&lt;. LISP-SEC |=. D |&lt;. TBD |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. Implement LISP-SEC http://tools.ietf.org/wg/lisp/draft-ietf-lisp-sec/ |
-|&lt;. Control message rate limiting |=. C |&lt;. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |&lt;. ETR: Clock sweep procedure to time TTL on map replies |
-|&lt;. PETR discovery |=. C |&lt;. |=. Research |=. TBD |=. *{color:red}TODO* |&lt;. Develop a mechanism for the MN to dynamically discover and configure the PETR. |
-|&lt;. Privacy |=. C |&lt;. Alberto R. |=. Research |=. Feb. 2012 |=. *{color:red}ONGOING* |&lt;. Develop mechanisms to better preserve MN privacy: more difficult to trace/record movements |
-|&lt;. IP sharing |=. C |&lt;.TBD |=. Research |=. TODO|=. *{color:red}TODO* |&lt;. Develop mechanisms to support reusing IPv4 EIDs for mobile nodes, due to address scarcity |
-|&lt;. IPv4-to-IPv6 transition mechanisms |=. C |&lt;. |=. Research |=. TBD |=. *{color:red}TODO* |&lt;. Develop a framework to enable easy transition from IPv4 to IPv6 |
-|&lt;. Fast handovers |=. C |&lt;. |=. Research |=. TBD |=. *{color:red}TODO* |&lt;. |
+|<. IPv6-in-IPv4 Encapsulation |=. D+C |<. Chris, Pranathi, Lori |=. High |=. Nov. 2011 |=. *{color:orange}ONGOING* |<. Control plane implementation needs testing. |
+|<. NAT traversal |=. D+C |<. Alberto R. |=. High |=. Feb. 2012|=. *{color:red}ONGOING* |<. Waiting for spec to become available. |
+|<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:orange}ONGOING* |<. Veena did some coding, have to see what we can use. |
+|<. Map versioning |=. D |<. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
+|<. Map-Notify |=. C |<. Albert L. |=. Medium |=. Jan. 2012|=. *{color:red}ONGOING* |<. |
+|<. Documentation |=. U |<. |=. Medium |=. TBD |=. *{color:red}TODO* |<. Docbook -> HTML |
+|<. Loglevel cleanup |=. U |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. There is no system currently in place for deciding the loglevel to use. Need to discuss which messages go into which severity level |
+|<. Binary package repositories |=. U |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. Create Ubuntu PPA, Gentoo ebuild overlay, etc. |
+|<. Merge kernel modules |=. D |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. No need to have two separate modules. Also, avoid hardcoded information |
+|<. LISP-SEC |=. D |<. TBD |=. Medium |=. TBD |=. *{color:red}TODO* |<. Implement LISP-SEC http://tools.ietf.org/wg/lisp/draft-ietf-lisp-sec/ |
+|<. Control message rate limiting |=. C |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. ETR: Clock sweep procedure to time TTL on map replies |
+|<. PETR discovery |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a mechanism for the MN to dynamically discover and configure the PETR. |
+|<. Privacy |=. C |<. Alberto R. |=. Research |=. Feb. 2012 |=. *{color:red}ONGOING* |<. Develop mechanisms to better preserve MN privacy: more difficult to trace/record movements |
+|<. IP sharing |=. C |<.TBD |=. Research |=. TODO|=. *{color:red}TODO* |<. Develop mechanisms to support reusing IPv4 EIDs for mobile nodes, due to address scarcity |
+|<. IPv4-to-IPv6 transition mechanisms |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a framework to enable easy transition from IPv4 to IPv6 |
+|<. Fast handovers |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. |
 
 ^*^ D = Data plane, C = Control plane, U = Usability
 
-See also &quot;project milestones&quot;:https://github.com/LISPmob/lispmob/issues/milestones?with_issues=no.
+See also "project milestones":https://github.com/LISPmob/lispmob/issues/milestones?with_issues=no.
