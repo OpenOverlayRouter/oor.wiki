@@ -1,5 +1,5 @@
 {background:#ddd}. |_. Item |_. Area* |_. Assignee(s) |_. Priority |_. ETA |_. Status |_. Comments |
-|<. IPv6-in-IPv4 Encapsulation |=. D+C |<. Chris, Pranathi, Lori |=. High |=. Nov. 2011 |=. *{color:orange}TESTING* |<. |
+|<. IPv6-in-IPv4 Encapsulation |=. D+C |<. Chris, Pranathi, Lori |=. High |=. Dec. 2011 |=. *{color:orange}TESTING* |<. |
 |<. NAT traversal |=. D+C |<. Alberto R. |=. High |=. Feb. 2012|=. *{color:red}ONGOING* |<. Waiting for spec to become available. |
 |<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:orange}TODO* |<. Veena did some coding, have to see what we can use. |
 |<. Map versioning |=. D |<. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
