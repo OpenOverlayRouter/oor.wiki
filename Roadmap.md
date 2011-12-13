@@ -15,7 +15,6 @@
 |<. IP sharing |=. C |<.TBD |=. Research |=. TODO|=. *{color:red}TODO* |<. Develop mechanisms to support reusing IPv4 EIDs for mobile nodes, due to address scarcity |
 |<. IPv4-to-IPv6 transition mechanisms |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a framework to enable easy transition from IPv4 to IPv6 |
 |<. Fast handovers |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. |
-|<. Connection Management |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a connection manager able to support multiple EIDs (multihoming) and to allocate flows according to a certain policy|
 
 ^*^ D = Data plane, C = Control plane, U = Usability
 
