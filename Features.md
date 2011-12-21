@@ -3,6 +3,7 @@ LISPmob supports the following features, as specified by [draft-ietf-lisp-16](ht
 ### Data plane (`lisp.ko` and `lisp_int.ko`)
 * `lmn0` virtual interface
 * IPv4-in-IPv4 encapsulation
+* IPv6-in-IPv4 encapsulation
 * Receiving Loc-Status-Bits (LSB) information
 * Many control plane functions below also need support from the data plane
 
