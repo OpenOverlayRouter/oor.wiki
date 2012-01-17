@@ -1,4 +1,4 @@
-LISPmob supports the following features, as specified by [draft-ietf-lisp-16](https://tools.ietf.org/html/draft-ietf-lisp-16):
+LISPmob supports the following features, as specified by [draft-ietf-lisp-16](https://tools.ietf.org/html/draft-ietf-lisp-19):
 
 ### Data plane (`lisp.ko` and `lisp_int.ko`)
 * `lmn0` virtual interface
