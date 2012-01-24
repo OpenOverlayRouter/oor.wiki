@@ -1,4 +1,4 @@
-LISPmob supports the following features, as specified by [draft-ietf-lisp-19](https://tools.ietf.org/html/draft-ietf-lisp-19):
+LISPmob supports the following features, as specified by [draft-ietf-lisp-20](https://tools.ietf.org/html/draft-ietf-lisp-20):
 
 ### Data plane (`lisp.ko` and `lisp_int.ko`)
 * `lmn0` virtual interface
@@ -11,11 +11,11 @@ LISPmob supports the following features, as specified by [draft-ietf-lisp-19](ht
 * Map-Register with a statically configured shared key to a single Map-Server
 * Map-Notify messages are verified for validy and the result is logged
 * Mapping lookups using a single, statically configured Map-Resolver
-* Sending [Solicit-Map-Request (SMR)](https://tools.ietf.org/html/draft-ietf-lisp-16#section-6.6.2) messages to all RLOCs in the map-cache and to a statically configured list of P-ITRs
+* Sending [Solicit-Map-Request (SMR)](https://tools.ietf.org/html/draft-ietf-lisp#section-6.6.2) messages to all RLOCs in the map-cache and to a statically configured list of P-ITRs
   * P-ITR list needs to be manually maintained in the configuration file, check the [LISP beta network map](http://www.lisp4.net/images/lisp-alt.pdf) for more info
 * Sending SMR-invoked Map-Requests using a single, statically configured Map-Resolver
 * Replying to (Encapsulated) Map-Request messages
-* [RLOC probing](https://tools.ietf.org/html/draft-ietf-lisp-16#section-6.3.2)
+* [RLOC probing](https://tools.ietf.org/html/draft-ietf-lisp#section-6.3.2)
   * Probe interval is a compiled-in constant, currently 30 seconds
   * Two probes are sent at an interval of one second, the corresponding RLOC is put in "Down" state after a timeout without a reply
   * Probes are sent for "Down" RLOCs as well, which are put back "Up" once a reply is received
