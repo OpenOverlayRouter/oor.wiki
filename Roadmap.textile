@@ -1,7 +1,9 @@
 {background:#ddd}. |_. Item |_. Area* |_. Assignee(s) |_. Priority |_. ETA |_. Status |_. Comments |
 |<. IPv6-in-IPv4 Encapsulation |=. D+C |<. Chris, Pranathi, Lori |=. High |=. Dec. 2011 |=. *{color:green}DONE* |<. |
 |<. NAT traversal |=. D+C |<. Alberto R. |=. High |=. Apr. 2012|=. *{color:orange}ONGOING* |<. https://tools.ietf.org/html/draft-ermagan-lisp-nat-traversal |
-|<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:orange}TODO* |<. Veena did some coding, have to see what we can use. |
+|<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. Veena did some coding, have to see what we can use. |
+|<. Instance ID support |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. |
+|<. Geolocation support |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. |
 |<. Map versioning |=. D |<. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
 |<. Map-Notify |=. C |<. Albert L. |=. Medium |=. Jan. 2012|=. *{color:gree}DONE* |<. Verify received Map-Notify messages and print result|
 |<. Documentation |=. U |<. |=. Medium |=. TBD |=. *{color:red}TODO* |<. Docbook -> HTML |
@@ -15,7 +17,7 @@
 |<. IP sharing |=. C |<.TBD |=. Research |=. TODO|=. *{color:red}TODO* |<. Develop mechanisms to support reusing IPv4 EIDs for mobile nodes, due to address scarcity |
 |<. IPv4-to-IPv6 transition mechanisms |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a framework to enable easy transition from IPv4 to IPv6 |
 |<. Fast handovers |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. |
-|<. Connection Management |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a connection manager able to support multiple EIDs (multihoming) and to allocate flows according to a certain policy |
+|<. Connection Management |=. C |<. |=. Research |=. TBD |=. *{color:orange}ONGOING* |<. Develop a connection manager able to support multiple EIDs (multihoming) and to allocate flows according to a certain policy |
 |<. Modularize Interface Management |=. C |<. |=. Open |=. TBD |=. *{color:red}TODO* |<. Modularize the existing interface management code and allow different backends (e.g., NETLINK, NetworkManager, ConnMan, ...) |
 
 ^*^ D = Data plane, C = Control plane, U = Usability
