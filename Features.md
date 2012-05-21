@@ -23,6 +23,8 @@ LISPmob supports the following features, as specified by [draft-ietf-lisp](https
   * Code on the ['natt'](https://github.com/LISPmob/lispmob/tree/natt) branch.
   * Compatible Map-Server and Re-encapsulating Tunnel Router (RTR) are needed.
   * No manual configuration required.
+  * Sending Info-Request messages to the Map-Server. Procesing Info-Reply answers.
+  * Sending Encapsulated Map-Register messages to the RTR. Procesing Data-Map-Notify answers.
 
 ### Tools
 * `lispconf` can be used to query the kernel module for information such as map-cache or database contents
