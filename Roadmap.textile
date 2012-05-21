@@ -13,7 +13,7 @@
 |<. LISP-SEC |=. D |<. TBD |=. Medium |=. TBD |=. *{color:red}TODO* |<. Implement LISP-SEC http://tools.ietf.org/wg/lisp/draft-ietf-lisp-sec/ |
 |<. Control message rate limiting |=. C |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. ETR: Clock sweep procedure to time TTL on map replies |
 |<. PETR discovery |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a mechanism for the MN to dynamically discover and configure the PETR. |
-|<. Privacy |=. C |<. Alberto R. |=. Research |=. Mar. 2012 |=. *{color:red}ONGOING* |<. Develop mechanisms to better preserve MN privacy: more difficult to trace/record movements |
+|<. Privacy |=. C |<. Alberto R. |=. Research |=. TBD |=. *{color:red}ONGOING* |<. Develop mechanisms to better preserve MN privacy: more difficult to trace/record movements |
 |<. IP sharing |=. C |<.TBD |=. Research |=. TODO|=. *{color:red}TODO* |<. Develop mechanisms to support reusing IPv4 EIDs for mobile nodes, due to address scarcity |
 |<. IPv4-to-IPv6 transition mechanisms |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a framework to enable easy transition from IPv4 to IPv6 |
 |<. Fast handovers |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. |
