@@ -30,4 +30,24 @@ LISPmob supports the following features, as specified by [draft-ietf-lisp](https
 * `lispconf` can be used to query the kernel module for information such as map-cache or database contents
 * TCP and UDP echo client/server for basic functionality testing
 
+### Multihoming
+* This option is still being tested. As of now it is distributed as the "multihoming" branch on the repository.
+* Lispmob accepts (and uses) multiple database-mapping entries in the configuration file (lispd.conf)
+* Compilation options: 
+  * Legacy Mode: Compile normally
+  * Full Multihoming: Compile adding -DLISPMOBMH to the CFLAGS var in lispd/Makefile
+* Legacy Mode:
+  * In this mode the Lispmob runs as usual except that it registers all database-mappings in the configuration file.
+  * The MN is able to "receive" data on any of its active interfaces.
+* Full Multihoming Mode:
+  * This mode of operation allows using any of the MN's active interfaces to transmit and receive.
+  * Lispmob keeps track of interfaces status (up/down) and updates the mapping system accordingly.
+  * The Data Plane module expects outgoing packets to be "marked" ("mark" field in sk_buff structure).
+      * mark 0 (no-mark) indicates "default" (i.e., the same behavior as in legacy mode)
+      * when another mark is used, the module uses the network device whose if_index (see /sys/class/net/<device_name>/ifindex) matches the mark
+  * Marking of flows can be done through iptables rules.
+  * Example of use:
+      * To force all packets with destination EID 10.0.1.2 use the interface with ifindex 2, one would use the following rule: 
+         * iptables -t MANGLE -I OUTPUT -d 10.0.1.2 -j MARK --set-mark 2
+
 Some features are not yet fully compliant with the specification. This page will be expanded to note the missing bits.
