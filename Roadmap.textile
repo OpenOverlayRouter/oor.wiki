@@ -17,7 +17,7 @@
 |<. IP sharing |=. C |<.TBD |=. Research |=. TODO|=. *{color:red}TODO* |<. Develop mechanisms to support reusing IPv4 EIDs for mobile nodes, due to address scarcity |
 |<. IPv4-to-IPv6 transition mechanisms |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. Develop a framework to enable easy transition from IPv4 to IPv6 |
 |<. Fast handovers |=. C |<. |=. Research |=. TBD |=. *{color:red}TODO* |<. |
-|<. Connection Management |=. C |<. |=. Research |=. TBD |=. *{color:orange}ONGOING* |<. Develop a connection manager able to support multiple EIDs (multihoming) and to allocate flows according to a certain policy |
+|<. Connection Management |=. C |<. |=. Research |=. TBD |=. *{color:orange}TESTING* |<. Develop a connection manager able to support multiple EIDs (multihoming) and to allocate flows according to a certain policy |
 |<. Modularize Interface Management |=. C |<. |=. Open |=. TBD |=. *{color:red}TODO* |<. Modularize the existing interface management code and allow different backends (e.g., NETLINK, NetworkManager, ConnMan, ...) |
 |<. Better PETR support |=. C |<. |=. Open |=. TBD |=. *{color:red}TODO* |<. Implement RLOC probing of PETRs  and support multiple configured PETRs |
 
