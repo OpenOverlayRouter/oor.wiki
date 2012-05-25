@@ -32,6 +32,7 @@ LISPmob supports the following features, as specified by [draft-ietf-lisp](https
 
 ### Multihoming
 * This option is still being tested. As of now it is distributed as the "multihoming" branch on the repository.
+* **Note**: Lispmob only uses those interfaces for which it finds a default route in the routing table. If you want to use multihoming, make sure to add a default routing entry (e.g., with metric > 0) for each one of the interfaces that you intend to use.
 * Lispmob accepts (and uses) multiple database-mapping entries in the configuration file (lispd.conf)
 * Compilation options: 
   * Legacy Mode: Compile normally
