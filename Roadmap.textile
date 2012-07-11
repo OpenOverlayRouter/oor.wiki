@@ -1,6 +1,6 @@
 {background:#ddd}. |_. Item |_. Area* |_. Assignee(s) |_. Priority |_. ETA |_. Status |_. Comments |
 |<. NAT traversal |=. D+C |<. Alberto R. |=. High |=. Apr. 2012|=. *{color:green}TESTING* |<. https://tools.ietf.org/html/draft-ermagan-lisp-nat-traversal |
-|<. Instance ID support |=. D+C |<. Chris, Lori |=. High |=. Jul. 2012|=. *{color:orange}ONGOING* |<. |
+|<. Instance ID support |=. D+C |<. Chris, Lori |=. High |=. Aug. 2012|=. *{color:orange}ONGOING* |<. |
 |<. Geolocation support |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. |
 |<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. Veena did some coding, have to see what we can use. |
 |<. Map versioning |=. D |<. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
