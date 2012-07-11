@@ -1,11 +1,9 @@
 {background:#ddd}. |_. Item |_. Area* |_. Assignee(s) |_. Priority |_. ETA |_. Status |_. Comments |
-|<. IPv6-in-IPv4 Encapsulation |=. D+C |<. Chris, Pranathi, Lori |=. High |=. Dec. 2011 |=. *{color:green}DONE* |<. |
 |<. NAT traversal |=. D+C |<. Alberto R. |=. High |=. Apr. 2012|=. *{color:green}TESTING* |<. https://tools.ietf.org/html/draft-ermagan-lisp-nat-traversal |
-|<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. Veena did some coding, have to see what we can use. |
 |<. Instance ID support |=. D+C |<. Chris, Lori |=. High |=. Jul. 2012|=. *{color:orange}ONGOING* |<. |
 |<. Geolocation support |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. |
+|<. Key management |=. D+C |<. Chris, Lori |=. High |=. TBD|=. *{color:red}TODO* |<. Veena did some coding, have to see what we can use. |
 |<. Map versioning |=. D |<. Chris |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
-|<. Map-Notify |=. C |<. Albert L. |=. Medium |=. Jan. 2012|=. *{color:green}DONE* |<. Verify received Map-Notify messages and print result|
 |<. Documentation |=. U |<. |=. Medium |=. TBD |=. *{color:red}TODO* |<. Docbook -> HTML |
 |<. Loglevel cleanup |=. U |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. There is no system currently in place for deciding the loglevel to use. Need to discuss which messages go into which severity level |
 |<. Binary package repositories |=. U |<. Lori |=. Medium |=. TBD |=. *{color:red}TODO* |<. Create Ubuntu PPA, Gentoo ebuild overlay, etc. |
@@ -21,6 +19,8 @@
 |<. Connection Management |=. C |<. |=. Research |=. TBD |=. *{color:orange}TESTING* |<. Develop a connection manager able to support multiple EIDs (multihoming) and to allocate flows according to a certain policy |
 |<. Modularize Interface Management |=. C |<. |=. Open |=. TBD |=. *{color:red}TODO* |<. Modularize the existing interface management code and allow different backends (e.g., NETLINK, NetworkManager, ConnMan, ...) |
 |<. Better PETR support |=. C |<. |=. Open |=. TBD |=. *{color:red}TODO* |<. Implement RLOC probing of PETRs  and support multiple configured PETRs |
+|<. Map-Notify |=. C |<. Albert L. |=. Medium |=. Jan. 2012|=. *{color:green}DONE* |<. Verify received Map-Notify messages and print result|
+|<. IPv6-in-IPv4 Encapsulation |=. D+C |<. Chris, Pranathi, Lori |=. High |=. Dec. 2011 |=. *{color:green}DONE* |<. |
 
 ^*^ D = Data plane, C = Control plane, U = Usability
 
