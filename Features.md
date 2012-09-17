@@ -25,6 +25,7 @@ LISPmob supports the following features, as specified by [draft-ietf-lisp](https
   * No manual configuration required.
   * Sending Info-Request messages to the Map-Server. Procesing Info-Reply answers.
   * Sending Encapsulated Map-Register messages to the RTR. Procesing Data-Map-Notify answers.
+* [Instance ID](http://tools.ietf.org/html/draft-farinacci-lisp-lcaf-10#section-4.1)
 
 ### Tools
 * `lispconf` can be used to query the kernel module for information such as map-cache or database contents
