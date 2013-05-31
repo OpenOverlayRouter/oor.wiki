@@ -2,6 +2,7 @@
 |<. NAT traversal |=. D+C |<. Alberto R. |=. High |=. Jul. 2013|=. *{color:green}ONGOING* |<. https://tools.ietf.org/html/draft-ermagan-lisp-nat-traversal |
 |<. Instance ID support |=. D+C |<. Albert L. |=. Medium |=. Sep. 2013|=. *{color:orange}TODO* |<. |
 |<. RLOC Probing |=. C |<. |=. Medium |=. Sep. 2013 |=. *{color:red}TODO* |<.  |
+|<. Control interface selection |=. C |<. |=. Medium |=.  TBD|=. *{color:red}TODO* |<.  |
 |<. Geolocation support |=. D+C |<. |=. Medium |=. TBD|=. *{color:red}TODO* |<. |
 |<. Map versioning |=. D |<.  |=. Medium |=. TBD |=. *{color:red}TODO* |<. xTR support for map versioning; Note: map versioning can solve the "when to stop sending SMR" problem |
 |<. Documentation |=. U |<. |=. Medium |=. TBD |=. *{color:red}TODO* |<. Docbook -> HTML |
