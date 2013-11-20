@@ -1,4 +1,18 @@
-{background:#ddd}. |_. Item |_. Area* |_. Assignee(s) |_. Priority |_. ETA |_. Status |_. Comments |
+This is the LISPmob Open Roadmap for 2014, please feel free to express your opinion, suggestions at criticism at the mailing list (users@lispmob.org).
+
+Keeping up-to-date with recent IETF drafts/standards.
+
+{background:#ddd}. |_. Item |_. Description |_. Priority |
+|<. Instance ID support |=. From "RFC6830":http://tools.ietf.org/html/rfc6830: "When multiple organizations inside of a LISP site are using private addresses [RFC1918] as EID-Prefixes, their address spaces MUST remain segregated due to possible address duplication.  An Instance ID in the address encoding can aid in making the entire AFI-based address unique.  See IANA Considerations (Section 14.2) for details on possible address encodings." |<. TBD |
+|<. LCAF support |=. LISP creates two separate namespaces, EIDs and RLOCs. To provide flexibility for several use-cases such namespaces can be expressed using a general syntax that supports geo-coordinates, names, etc. More details can be found at "draft-ietf-lisp-lcaf":http://www.ietf.org/id/draft-ietf-lisp-lcaf-03.txt |<. TBD |
+|<. ITR+PITR persistent list |=. This list will be updated automatically and stored in a file. When LISPmob starts, SMR to all locators of this list. With this we can also remove the proxy-ITR list of the configuration file |<. TBD |
+|<. Advanced reachability algorithms |=. Implement the reachability algorithms discussed in "RFC6830":http://tools.ietf.org/html/rfc6830#section-6.3 |<. TBD |
+
+
+
+
+
+
 |<. Instance ID support |=. D+C |<. Albert L. |=. Medium |=. Dic. 2013|=. *{color:orange}TODO* |<. |
 |<. Control interface selection |=. C |<. |=. Medium |=.  TBD|=. *{color:red}TODO* |<.  |
 |<. Geolocation support |=. D+C |<. |=. Medium |=. TBD|=. *{color:red}TODO* |<. |
