@@ -1,6 +1,6 @@
 This is the LISPmob Open Roadmap for 2014, please feel free to express your opinion, suggestions at criticism at the mailing list (users@lispmob.org).
 
-Keeping up-to-date with recent IETF drafts/standards.
+*Keeping up-to-date with recent IETF drafts/standards*
 
 {background:#ddd}. |_. Item |_. Description |_. Priority |
 |<. Instance ID support |=. From "RFC6830":http://tools.ietf.org/html/rfc6830: "When multiple organizations inside of a LISP site are using private addresses [RFC1918] as EID-Prefixes, their address spaces MUST remain segregated due to possible address duplication.  An Instance ID in the address encoding can aid in making the entire AFI-based address unique.  See IANA Considerations (Section 14.2) for details on possible address encodings." |<. TBD |
@@ -8,7 +8,14 @@ Keeping up-to-date with recent IETF drafts/standards.
 |<. ITR+PITR persistent list |=. This list will be updated automatically and stored in a file. When LISPmob starts, SMR to all locators of this list. With this we can also remove the proxy-ITR list of the configuration file |<. TBD |
 |<. Advanced reachability algorithms |=. Implement the reachability algorithms discussed in "RFC6830":http://tools.ietf.org/html/rfc6830#section-6.3 |<. TBD |
 
+*Infrastructure components*
 
+This items aims to enable innovation in the LISP infrastructure components by implementing functionalities within LISPmob that allow quick prototyping.
+
+{background:#ddd}. |_. Item |_. Description |_. Priority |
+|<. LISPmob API |=. Allow third-party software to control LISPmob (Map-Cache, multihoming, reachability, etc...) by means of an API |<. TBD |
+|<. LISPmob in other platforms |=. Integrate LISPmob with other systems such as OpenVSwitch, OpenDayLight, etc.. |<. TBD |
+|<. RTR mode |=. Support Re-encapsulating Tunnel Router (RTR) mode as defined in "draft-ermagan-lisp-nat-traversal":http://tools.ietf.org/html/draft-ermagan-lisp-nat-traversal-04 |<. TBD |
 
 
 
