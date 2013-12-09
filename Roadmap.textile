@@ -16,6 +16,8 @@ This items aims to enable innovation in the LISP infrastructure components by im
 |<. LISPmob API |=. Allow third-party software to control LISPmob (Map-Cache, multihoming, reachability, etc...) by means of an API |<. TBD |
 |<. LISPmob in other platforms |=. Integrate LISPmob with other systems such as OpenVSwitch, OpenDayLight, etc.. |<. TBD |
 |<. RTR mode |=. Support Re-encapsulating Tunnel Router (RTR) mode as defined in "draft-ermagan-lisp-nat-traversal":http://tools.ietf.org/html/draft-ermagan-lisp-nat-traversal-04 |<. TBD |
+|<. Map Server/Map Resolver mode |=. Support Map-Server and Map-Resolver (MS/MR) mode as defined in "RFC6833":http://tools.ietf.org/html/rfc6833 |<. TBD |
+|<. PITR/PETR mode |=. RFC6832":http://tools.ietf.org/html/rfc6832 |<. TBD |
 
 *Edge components*
 
