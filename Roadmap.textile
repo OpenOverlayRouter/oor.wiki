@@ -29,4 +29,4 @@ This items aims to implement features that enable new edge-based use-cases.
 |<. Implement NAT to non-NAT handover |=. Currently LISPmob does not support a vertical/horizontal handover from NAT to non-NATed networks. Implementing this would allow LISPmob to fully support vertical and horizontal handovers|<. TBD |
 |<. Optimize handover latency |=. Currently the handover latency for LISP is too large, in the order of seconds. The LISPmob community can try to find optimizations and reduce it to the order of hundreds of ms.|<. TBD |
 |<. liblispmob |=. LISPmob has a robust implementation of LISP, we can leverage this to create a library that can be used by any third party software that wants to use part of the LISP functionality.|<. TBD |
-
+|<. Manual configuration for NAT-traversal|=. Support for manual configuration of the src RLOC in the NAT-box to correctly advertise it in the Map-Register.|<. TBD |
