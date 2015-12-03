@@ -1,0 +1,1 @@
+Here is a list of the Open Overlay Router mailing list. Until we develop our own mailing list policies, please follow the [LKML rules](http://www.tux.org/lkml/#s3-9) for posting style. Additionally, "[How To Ask Questions The Smart Way](http://www.catb.org/~esr/faqs/smart-questions.html)" by [Eric S. Raymond](https://en.wikipedia.org/wiki/Eric_S._Raymond) may prove a useful read.
