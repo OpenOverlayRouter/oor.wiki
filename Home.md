@@ -10,6 +10,5 @@ This wiki provides information about the project for users and developers, and i
 * [[Mailing lists]]
 * [[Send your contributions]]
 * [[Report bugs]]
-* [[Comunity by laws]]
 * [[Contributors]]
 * [[Community bylaws]]
