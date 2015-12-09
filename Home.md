@@ -6,6 +6,7 @@ This wiki provides information about the project for users and developers, and i
 * [[Features]]
 * [[Roadmap]]
 * [[Use cases]]
+* [[Downloads]]
 
 ## Community
 * [[Mailing lists]]
