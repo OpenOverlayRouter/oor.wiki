@@ -1,4 +1,4 @@
-## Software maintainer
+## Software maintainers
 
 * Alberto Rodriguez
 * Albert López
