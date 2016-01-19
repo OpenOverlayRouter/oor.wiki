@@ -19,8 +19,8 @@ NAT traversal is not yet available for this version, the usage of OOR on Android
 
 The two different editions of the OOR application have different requirements. OOR for rooted devices requires root access and Android version 2.3.6 or higher, while OOR for non-rooted devices requires Android 4.0 or higher. Please note that due to a bug on Android 4.4.0 and onwards, the non-rooted version of OOR will not work on Android 4.4.0, 4.4.1, 4.4.2 or 4.4.3. The bug was fixed on Android 4.4.4. To ease the installation process we strongly recommend installing OOR through Google Play (search for “open overlay router”), however you can also download a precompiled APK package file from this website or compile the app from sources yourself. In any case, if you choose to install OOR without using Google Play, the device must be configured to allow the installation of packages from "unknown sources" (System Settings -> Security -> Device Administration).
 
-* [OOR NO Root](http://lispmob.org/sites/default/files/users/user1/packages/android/lispmob-noroot-0.4.1.4.apk)
-* [OOR Root](http://lispmob.org/sites/default/files/users/user1/packages/android/lispmob-root-0.4.1.4.apk)
+* [OOR NO Root](http://www.openoverlayrouter.org/downloads/Android/openoverlayrouter-noroot-1.0.apk)
+* [OOR Root](http://www.openoverlayrouter.org/downloads/Android/openoverlayrouter-root-1.0.apk)
 
 **WARNING**
 
