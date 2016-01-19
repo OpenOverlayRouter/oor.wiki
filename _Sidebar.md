@@ -4,6 +4,7 @@
 * [[Features]]
 * [[Roadmap]]
 * [[Use cases]]
+* [[Release notes]]
 * [[Downloads]]
 
 **Community**
