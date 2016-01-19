@@ -1,4 +1,4 @@
-LISPmob supports the following features, as specified by [RFC 6830](http://tools.ietf.org/html/rfc6830):
+OpenOverlayRouter supports the following features:
 
 
     * Register to the Mapping System
