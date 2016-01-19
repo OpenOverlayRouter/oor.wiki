@@ -4,12 +4,12 @@ Open Overlay Router is available for Linux, OpenWrt routers and Android. You can
 
 Get the precompiled  package of OpenWrt with LISPmob in the following link:
 
-    AR71XX routers
+* [AR71XX routers](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/)
 
 Or you can install Open Overlay Router from ipk installing these files:
 
-    oor_0.5.1_ar71xx.ipk
-    libzmq-nc_4.1.1-1_ar71xx.ipk (dependence)
+* [oor_1.0.0-1_ar71xx.ipk] (http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/packages/oor_1.0.0-1_ar71xx.ipk)
+* [libzmq-nc_4.1.1-1_ar71xx.ipk](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/packages/libzmq-nc_4.1.1-1_ar71xx.ipk) (dependence)
 
 ### Android
 
