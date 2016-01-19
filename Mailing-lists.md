@@ -4,16 +4,16 @@ Here is a list of the Open Overlay Router mailing list. Until we develop our own
 
 This is a general, low-volume list for important announcements, such as new releases.
 
-[Subscribe](http://mail.openoverlayrouter.org/cgi-bin/mailman/listinfo/announce)
+[Subscribe](http://mail.openoverlayrouter.org/mailman/listinfo/announce)
 
 **Devel**
 
 This is the mailing list for developers, or people interested  into development aspects.
 
-[Subscribe](http://mail.openoverlayrouter.org/cgi-bin/mailman/listinfo/devel)
+[Subscribe](http://mail.openoverlayrouter.org/mailman/listinfo/devel)
 
 **Users**
 
 This is the mailing list that provides the community-driven support.
 
-[Subscribe](http://mail.openoverlayrouter.org/cgi-bin/mailman/listinfo/users)
+[Subscribe](http://mail.openoverlayrouter.org/mailman/listinfo/users)
