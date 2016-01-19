@@ -1,0 +1,11 @@
+OpenOverlayRouter is a fork of the last release of the LISPmob project (version 0.5.2.) adapted to deliver a flexible and modular open-source implementation to deploy programmable overlay networks. Major new functionalities include a new control plane to configure xTR devices through NETCONF and a new data plane based on VXLAN-GPE. For the full list of functionalities refer to the features section.
+
+
+New functionalities (since LISPmob 0.5.2):
+
+* NETCONF support to configure xTR device:
+  -  Add / Remove database mappings
+  -  Add / Remove Map Servers
+  -  Add / Remove Map Resolvers
+* Packet encapsulation using VXLAN-GPE. Next protocol can be IPv4 or IPv6.
+* Support for InstanceID (IID) and Virtual Network Identifier (VNI) at control and data plane.  OOR doesn't support overlapping local prefixes with different IIDs.
