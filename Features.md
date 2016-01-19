@@ -11,7 +11,8 @@ LISPmob supports the following features, as specified by [RFC 6830](http://tools
     * Solicit-Map-Request
     * RLOC Probing
     * Multihoming
-    * Experimental NAT Traversal
+    * Explicit Locator Path (ELPs)
+    * Instance ID support
     * Mobility
     * NETCONF/YANG support
     * Multiple encapsulations (VXLAN-GPE, LISP)
