@@ -1,6 +1,12 @@
 Open Overlay Router is available for Linux, OpenWrt routers and Android. You can get the source code to compile OOR for each of the platforms [here](https://github.com/OpenOverlayRouter/oor).
 
-###OpenWrt
+### Linux
+
+Get the .zip with the latest available release here
+
+* [Linux - latest](https://github.com/OpenOverlayRouter/oor/releases/latest)
+
+### OpenWrt
 
 Get the precompiled  package of OpenWrt with LISPmob in the following link:
 
@@ -24,5 +30,5 @@ The two different editions of the OOR application have different requirements. O
 
 **WARNING**
 
-The programs are provided as is without any  warranty.
-Although the author has attempted to find and correct any bugs in the free software application, the author is not responsible for any damage or losses of any kind caused by the use or misuse of the application.
+The software is provided as is without any  warranty.
+Although the authors have attempted to find and correct any bugs in the free software application, the authors are not responsible for any damage or losses of any kind caused by the use or misuse of the application.
