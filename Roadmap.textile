@@ -4,10 +4,11 @@ This is the OOR Open Roadmap for 2016, please feel free to express your opinion,
 
 {background:#ddd}. |_. Item |_. Description |
 
+
+|<. Multiple-tuple lookup |=.Right now OOR forwards based on the destination, by implementing "draft-rodrigueznatal-lisp-multi-tuple-eids-00":https://tools.ietf.org/html/draft-rodrigueznatal-lisp-multi-tuple-eids-00 OOR will support forwarding based on 2-tuple, 5-tuple and SPI,SI. |
+|<.Containers |=. OOR running inside containers has not been tested. |
 |<. Service Function Chaining/NSH support |=. Implement support for NSH encapsulation, classification and forwarding. |
 |<. Proxy ITR/ETR support |=. Support to internetwork with legacy routers by implementing Proxy ITR/ETR support. |
-|<. Multiple-tuple lookup |=.Right now OOR forwards based on the destination, by implementing [draft-rodrigueznatal-lisp-multi-tuple-eids-00](https://tools.ietf.org/html/draft-rodrigueznatal-lisp-multi-tuple-eids-00) OOR will support forwarding based on 2-tuple, 5-tuple and SPI,SI. |
-|<.Containers |=. OOR running inside containers has not been tested. |
 |<.OpenStack|=. Implement OOR support for OpenStack so it can be launched remotely and automatically. |
 |<. Advanced reachability algorithms |=. Implement the (more advanced) reachability algorithms discussed in "RFC6830":http://tools.ietf.org/html/rfc6830#section-6.3 |
 |<. DPDK Hardware-based perfromance |=. Implement DPDK support to enable line-rate forwarding speed. |
@@ -22,5 +23,5 @@ This items aims to implement features that enable new SDN edge-based use-cases.
 |<. Netconf for edge devices (Android, OpenWRT) |=. Currently OOR supports Netconf/YANG, however such functionality has not been ported to Android and OpenWRT.|
 |<. Implement NAT to non-NAT handover |=. Currently OOR does not support a vertical/horizontal handover from NAT to non-NATed networks. Implementing this would allow LISPmob to fully support vertical and horizontal handovers|
 |<. Optimize handover latency |=. Currently the handover latency for LISP is too large, in the order of seconds. The LISPmob community can try to find optimizations and reduce it to the order of hundreds of ms.|
-|<. NAT-Traversal|=. Support NAT-Traversal as defined in [draft-ermagan-lisp-nat-traversal](https://datatracker.ietf.org/doc/draft-ermagan-lisp-nat-traversal/).|
+|<. NAT-Traversal|=. Support NAT-Traversal as defined in "draft-ermagan-lisp-nat-traversal":https://datatracker.ietf.org/doc/draft-ermagan-lisp-nat-traversal/.|
 |<. Manual configuration for NAT-traversal|=. Support for manual configuration of the src RLOC in the NAT-box to correctly advertise it in the Map-Register.|
