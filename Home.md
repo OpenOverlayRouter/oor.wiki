@@ -1,6 +1,20 @@
-The [**LISPmob** project](http://lispmob.org/) aims to provide a Linux implementation of the [LISP](https://tools.ietf.org/html/rfc6830) and  [LISP Mobile Node specification](https://tools.ietf.org/html/draft-meyer-lisp-mn), enabling seamless roaming of Linux devices in the global Internet, while maintaining the same IP address.
+## What is OOR?
 
-This wiki provides information about the project for users and developers, and is open for contributions from the community. That means any registered Github user is able to modify its contents. We would like to keep it this way, but order to stay organized we ask you to inform your intentions on the [developer mailing list](https://lispmob.org/mailman/listinfo/devel) and/or our IRC channel [**#lispmob**](http://webchat.freenode.net/?randomnick=1&channels=#lispmob&prompt=1) on [FreeNode](http://freenode.net) if you intend to create a new page, make major rewrites of existing pages or modify this home page.
+Open Overlay Router (OOR, pronounced as double-O R) is an open-source implementation to create programmable overlay networks. OOR is a production quality and fully featured overlay router implementation, written in C, available for Linux, Android and OpenWRT and, open-sourced under the Apache 2.0 license.
+
+OOR aims to be a key tool in SDN/NFV environments. OOR works with OpenDayLight to easily created programmable overlay services. By combining OOR and OpenDayLight [LISPFlowMappings module](https://wiki.opendaylight.org/view/OpenDaylight_Lisp_Flow_Mapping:Architecture), overlay networks can be configured and provisioned using NETCONF/YANG and controlled during run-time using the LISP control-plane. As an example and during runtime traffic can be steered on-the-fly through different OORs by only interfacing with ODL. Check more [use-cases](https://github.com/OpenOverlayRouter/oor/wiki/Use-cases) for OOR.
+
+OOR supports multiple encapsulations (data-planes): VXLAN-GPE [draft-quinn-vxlan-gpe-04](https://datatracker.ietf.org/doc/draft-quinn-vxlan-gpe/) and LISP [RFC6830](https://tools.ietf.org/html/rfc6830), as well as control-planes: NETCONF [RFC6241](https://tools.ietf.org/html/rfc6241) with YANG data modeling and the LISP control-plane [RFC6833](https://tools.ietf.org/html/rfc6833). OOR aims to provide support for other well-established data and control-planes in the near future. In addition, OOR supports L3 overlays (IPv4 and IPv6) as well as several key overlay features (multihoming, L3 mobility, pub/sub, active path probing). Check the OOR [features](https://github.com/OpenOverlayRouter/oor/wiki/Features).
+
+In addition, OOR targets the edge of SDN deployments and it is available for Android and OpenWRT (home router) deployments. With this, SDN can be available at the edge, and SDN controllers can also steer traffic and provision configurations at edge devices. Check the [binaries](https://github.com/OpenOverlayRouter/oor/wiki/Downloads) available for OOR.
+
+OOR runs in Linux as a user-space daemon and it is designed in such a way that it is compatible with many other network services (DHCP, standard routing, ACLs, L2 forwarding, etc). As for performance we are also developing DPDK hardware support for line-rate forwarding speed.
+
+Feel free to engage the OOR community through the [mailing lists](https://github.com/OpenOverlayRouter/oor/wiki/Mailing-lists) and contribute as a user, [reporting bugs](https://github.com/OpenOverlayRouter/oor/wiki/Report-bugs), suggesting features, or developing new functionalities. Check the [roadmap](https://github.com/OpenOverlayRouter/oor/Roadmap), but feel free to propose your own functionalities.
+
+## History
+
+OOR was forked in December 2015 from LISPmob.org, LISPmob was initially developed as a LISP mobile node implementation but soon became a fully featured LISP router (xTR in LISP terminology) implementation. The community (mainly researchers, companies and startups) started using it in different ways and as a result added support for other data and control planes as well as integration with ODL. With this, LISPmob evolved and became an overlay router supporting protocols well beyond LISP, that is why we decided to launch the Open Overlay Router project in January 2016. With plan to add even more data and control-plane protocols as well as integrate OOR with other well-established open-source communities, such as OpenStack. 
 
 ## Project
 * [[Features]]
