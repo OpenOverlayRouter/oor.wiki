@@ -24,7 +24,6 @@ The current members of the PMC are (in alphabetical order):
 * Albert Cabellos
 * Florin Coras
 * Vina Ermagan
-* Dino Farinacci
 * Lorand Jakab
 * Fabio Maino
 * Alberto Rodriguez
