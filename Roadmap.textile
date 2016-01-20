@@ -1,4 +1,4 @@
-This is the LISPmob Open Roadmap for 2014, please feel free to express your opinion, suggestions at criticism at the mailing list (users@lispmob.org).
+This is the OOR Open Roadmap for 2016, please feel free to express your opinion, suggestions at criticism at the mailing list (users@openoverlayrouter.org).
 
 *Keeping up-to-date with recent IETF drafts/standards*
 
