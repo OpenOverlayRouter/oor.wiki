@@ -6,6 +6,7 @@
 * [[Use cases]]
 * [[Release notes]]
 * [[Downloads]]
+* [[Beta network]]
 
 **Community**
 * [[Mailing lists]]
