@@ -22,7 +22,7 @@ The current maintainers of the OOR code are listed below
 
 ## Contributors
 
-These people is contributing code to the OOR project or has contributed code in the past
+These people are contributing code to the OOR project or have contributed code in the past
 
 * David Meyer
 * Chris White
