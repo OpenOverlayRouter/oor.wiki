@@ -9,8 +9,8 @@
 
 **Community**
 * [[Mailing lists]]
-* [[Send your contributions]]
 * [[Report bugs]]
 * [[Contributors]]
+* [[Contributions]]
 * [[Community bylaws]]
 * [[Social media]]
