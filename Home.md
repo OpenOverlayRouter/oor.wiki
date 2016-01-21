@@ -28,6 +28,7 @@ OOR was forked in December 2015 from LISPmob.org, LISPmob was initially develope
 * [[Use cases]]
 * [[Release notes]]
 * [[Downloads]]
+* [[Beta network]]
 
 ## Community
 * [[Mailing lists]]
