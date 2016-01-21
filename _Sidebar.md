@@ -10,7 +10,6 @@
 **Community**
 * [[Mailing lists]]
 * [[Report bugs]]
-* [[Contributors]]
 * [[Contributions]]
 * [[Community bylaws]]
 * [[Social media]]
