@@ -3,8 +3,6 @@ This is the OOR Open Roadmap for 2016, please feel free to express your opinion,
 *Core components*
 
 {background:#ddd}. |_. Item |_. Description |
-
-
 |<. Multiple-tuple lookup |=.Right now OOR forwards based on the destination, by implementing "draft-rodrigueznatal-lisp-multi-tuple-eids-01":https://tools.ietf.org/html/draft-rodrigueznatal-lisp-multi-tuple-eids-01 OOR will support forwarding based on 2-tuple, 5-tuple and SPI,SI. |
 |<. Data-Plane Encryption |=. Support encryption at the data-plane with "draft-ietf-lisp-crypto-03":https://tools.ietf.org/html/draft-ietf-lisp-crypto-03 |
 |<.Containers |=. OOR running inside containers (e.g. "Docker":https://www.docker.com/) has not been tested. |
