@@ -20,7 +20,7 @@ Feel free to engage the OOR community through the [mailing lists](https://github
 
 ![LISPmob to OOR](http://openoverlayrouter.org/images/wiki/lispmob-to-oor.png)
 
-OOR was forked in December 2015 from LISPmob.org, LISPmob was initially developed as a LISP mobile node implementation but soon became a fully featured LISP implementation (i.e. not only mobile node). The community (mainly researchers, companies and startups) started using it in different ways and as a result it was added support for other data and control planes as well as integration with ODL. With this, LISPmob evolved and became an overlay router supporting protocols well beyond LISP, that is why we decided to launch the Open Overlay Router project in January 2016. With plan to add even more data and control-plane protocols as well as integrate OOR with other well-established open-source communities besides ODL, such as OpenStack. 
+OOR was released in December 2015 as a rename of the LISPmob.org project. LISPmob was initially developed as a LISP mobile node implementation but soon became a fully featured LISP implementation (i.e. not only mobile node). The community (mainly researchers, companies and startups) started using it in different ways and as a result it was added support for other data and control planes as well as integration with ODL. With this, LISPmob evolved and became an overlay router supporting protocols well beyond LISP, that is why we decided to launch the Open Overlay Router project in January 2016. With plan to add even more data and control-plane protocols as well as integrate OOR with other well-established open-source communities besides ODL, such as OpenStack. 
 
 ## Project
 * [[Features]]
