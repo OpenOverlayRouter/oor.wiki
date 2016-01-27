@@ -29,6 +29,7 @@ These people are contributing code to the OOR project or have contributed code i
 * Lorand Jakab
 * Pranathi Mamidi
 * Marc Portolés
+* Vasileios Lakafosis
 * Matthieu Coudron
 * Rene Bartsch
 * Michiel Blokzijl
