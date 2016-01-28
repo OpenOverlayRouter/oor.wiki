@@ -16,3 +16,11 @@ OpenOverlayRouter supports the following features:
     * Mobility
     * NETCONF/YANG support
     * Multiple encapsulations (VXLAN-GPE, LISP)
+
+OpenOverlayRouter has been tested and is interoperable with:
+
+* Cisco routers
+* lispers.net
+* OpenLISP
+* ODL
+* Netopeer
