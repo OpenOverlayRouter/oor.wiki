@@ -19,7 +19,7 @@ OpenOverlayRouter supports the following features:
 
 OpenOverlayRouter has been tested and is interoperable with:
 
-* Cisco routers
+* Cisco
 * lispers.net
 * OpenLISP
 * ODL
