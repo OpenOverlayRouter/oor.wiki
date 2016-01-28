@@ -25,11 +25,15 @@ The current maintainers of the OOR code are listed below
 These people are contributing code to the OOR project or have contributed code in the past
 
 * David Meyer
+* Preethi Natarajan
+* Vina Ermagan
 * Chris White
+* Albert Cabellos
 * Lorand Jakab
-* Pranathi Mamidi
 * Marc Portolés
+* Pranathi Mamidi
 * Vasileios Lakafosis
+* Konrad Gawda
 * Matthieu Coudron
 * Rene Bartsch
 * Michiel Blokzijl
