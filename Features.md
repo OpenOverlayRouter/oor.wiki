@@ -11,6 +11,7 @@ OpenOverlayRouter supports the following features:
     * Solicit-Map-Request
     * RLOC Probing
     * Multihoming
+    * Experimental NAT traversal (xTR & MN)
     * Explicit Locator Path (ELPs)
     * Instance ID support
     * Mobility
