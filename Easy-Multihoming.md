@@ -2,7 +2,7 @@
 
 You can follow these steps for a fast and easy way to use multihoming at home.
 * Get the recommended router (Linksys WRT1200AC)
-* Download [[this image || http://openoverlayrouter.org/downloads/OpenWrt/openwrt-mvebu-armada-385-linksys-caiman-squashfs-factory.img ]]
+* Download [this image](http://openoverlayrouter.org/downloads/OpenWrt/openwrt-mvebu-armada-385-linksys-caiman-squashfs-factory.img)
 * Upload it via the original router firmware
 * Configure LISP parameters
 * Enjoy multihoming!
@@ -19,7 +19,7 @@ Once you get your hands on it, connect two internet cables to the ports shown be
 
 **OpenWrt image**
 
-The next step is downloading the image and prepare the router to load it. Head to this [page](oor) and download the **openwrt-oor.img** file.
+The next step is downloading [the image](http://openoverlayrouter.org/downloads/OpenWrt/openwrt-mvebu-armada-385-linksys-caiman-squashfs-factory.img) and prepare the router to load it.
 
 Now turn on your router, open your preferred browser and navigate to **192.168.1.1**. You should see this screen:
 
