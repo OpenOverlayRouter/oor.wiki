@@ -17,6 +17,8 @@ Or you can install Open Overlay Router from ipk installing these files:
 * [oor_1.1-1_ar71xx.ipk] (http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/oor_1.1-1_ar71xx.ipk)
 * [libzmq-nc_4.1.1-1_ar71xx.ipk](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/libzmq-nc_4.1.1-1_ar71xx.ipk) (dependence)
 
+There is also available an OpenWrt image pre-configured for easy home multihoming on certain router models. Multihoming enables bandwidth aggregation over several links and/or link backup. If you are interested, you can read all the details [[here| Easy Multihoming]]. 
+
 ### Android
 
 Open Overlay Router includes support for Android devices operating as LISP mobile nodes (LISP-MN). There are two different editions of the OOR Android application, for rooted devices and for non-rooted devices. It is expected that in the future the root version will provide features beyond those available on the non-root version, however on current version there is just one root-only feature, support for IPv6 RLOCs. In both editions, there is a limit of one IPv4 EID and one IPv6 EID mapped to one or more RLOC interfaces. Even though several interfaces can be managed by OOR at the same time, they can only be used in an active-backup fashion (no more than one interface used at once). 
