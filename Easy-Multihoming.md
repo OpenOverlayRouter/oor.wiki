@@ -42,9 +42,9 @@ Mouse over the Network option and click **OOR Configuration**.
 
 The following page will be shown:
 
-[[http://openoverlayrouter.org/images/wiki/openwrt-mh/luci2.png]]
+[[http://openoverlayrouter.org/images/wiki/openwrt-mh/luci_2.png]]
 
-[[http://openoverlayrouter.org/images/wiki/openwrt-mh/luci3.png]]
+[[http://openoverlayrouter.org/images/wiki/openwrt-mh/luci_3.png]]
 
 To fill this information up, contact with your LISP provider and they will send you the details.
 
