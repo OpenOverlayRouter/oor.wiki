@@ -7,6 +7,7 @@
 * [[Release notes]]
 * [[Downloads]]
 * [[Beta network]]
+* [[Research]]
 
 **Community**
 * [[Mailing lists]]
