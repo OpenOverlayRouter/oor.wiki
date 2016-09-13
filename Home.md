@@ -29,6 +29,7 @@ OOR was released in December 2015 as a rename of the LISPmob.org project. LISPmo
 * [[Release notes]]
 * [[Downloads]]
 * [[Beta network]]
+* [[Research]]
 
 ## Community
 * [[Mailing lists]]
