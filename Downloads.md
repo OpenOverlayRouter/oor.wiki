@@ -14,8 +14,8 @@ Get the precompiled  package of OpenWrt with LISPmob in the following link:
 
 Or you can install Open Overlay Router from ipk installing these files:
 
-* [oor_1.1-1_ar71xx.ipk] (http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/oor_1.1-1_ar71xx.ipk)
-* [libzmq-nc_4.1.1-1_ar71xx.ipk](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/libzmq-nc_4.1.1-1_ar71xx.ipk) (dependence)
+* [oor_1.1-2_ar71xx.ipk] (http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/packages/oor_1.1-2_ar71xx.ipk)
+* [libzmq-nc_4.1.1-1_ar71xx.ipk](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/packages/libzmq-nc_4.1.1-1_ar71xx.ipk) (dependence)
 
 There is also available an OpenWrt image pre-configured for easy home multihoming on certain router models. Multihoming enables bandwidth aggregation over several links and/or link backup. If you are interested, you can read all the details [[here| Easy Multihoming]]. 
 
