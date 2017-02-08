@@ -26,8 +26,66 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 **Mentor (Windows port):** Albert Cabellos (acabello@ac.upc.edu)
 
-Automatic testing for Open Overlay Router
+## Automatic testing for Open Overlay Router
 
-Brief: The objective of this project is to design and implement an automatic tool or set of tools to test OOR.
+**Brief:** The objective of this project is to design and implement an automatic tool or set of tools to test OOR.
+1. Ideally, OOR testing covers two scenarios: software testing and networking testing. 
+2. Software testing should test the code itself, its formal correctness and error proneness. 
+   - Test code must be developed and OOR code should be adapted to be test-aware.
+   - It is desirable to follow some unit testing alike approach, like the xUnit framework. 
+   - Existing unit testing frameworks for C like “Check” are encouraged to be used
+3. Networking testing refers to the behavior of OOR regarding LISP protocol
+   - OOR correct LISP operation must be tested by means of a test network.
+   - Different instances of OOR should be running on different devices, communications between each other and with other LISP devices must be established, and correct LISP behavior must be observed.
+   - Virtualization solutions for managing multiple OOR instances are encouraged. A solution like User-mode Linux should be deployed for testing purposes.
+   - Automatic test over the test network with automatic result gathering is required
+   - A centralized way of defining, configuring and operate the test network is desirable
+4. Students can focus on the test scenario they feel more confident about or more challenging, but a full test solution, covering both cases, is desirable.
+
+**Technologies:** C
+
+**Skills:** Basic networking knowledge. Familiar with unit testing frameworks. Familiar with virtualization solutions.
+
+**Mentor:** Albert López (alopez@ac.upc.edu)
+
+## SDN Controller for the LISP experimental beta network
+
+**Intro:** The LISP Beta Network (www.lisp4.net) is a multi-vendor worldwide experimental network with more than 200 participating institutions over more than 20 countries. The main goal of this project is to develop, following the Software-Defined Networking paradigm, an extension to a SDN controller to provision, monitor, troubleshoot and visualize the LISP BETA network from a central server. This will be done extending the open-source OpenDayLight SDN controller [https://www.opendaylight.org/](https://www.opendaylight.org/).
+
+**Brief:** The objective of this project is to extend the OpenDayLight SDN controller with a module that helps to provision, monitor, troubleshoot and visualize the LISP BETA experimental network.
+
+Develop a module for the OpenDayLight SDN controller to provision, troubleshoot, monitor and visualize the LISP Beta network:
+   - Develop a southbound protocol (CLI) to connect with routers
+   - Develop a database within ODL to store the information, this can be done also extending the existing LISPFlowMappings OpenDayLight module
+   - Develop a UI to visualize the information, for this consider NextUI
+   - Develop the required logic to troubleshoot and monitor the network
+
+**Technologies:** C, JAVA
+
+**Skills:** Basic networking knowledge. Familiar with software defined networking concepts.
+
+**Mentors:** Jordi Paillissé (jpvilanova@gmail.com)
+
+## Realizing the first Internet of Everything OOR Implementation
+
+**Intro:** In the upcoming era of ubiquitous cognition, the capability of gathering, procession and presenting vast amounts of data captured by spatially distributed sensors in an efficient and low-cost way is as essential as ever. Although a plethora of ultra-low cost and physically small sensors have been demonstrated, only few of these research efforts have managed to integrate these sensing modules with massive wireless sensor network (WSN) platforms or cyber-physical systems; a sine-qua-non step. The paradigm of the IoT/IoE, backed by machine-to-machine (M2M) communication functionality, involves the combination of Internet-connected embedded devices with Web-based services, so that these devices are universally an integral part of the Internet 
+
+**Brief:** The objective of this project is to identify the least powerful, in terms of computational power and memory, hardware platform (e.g., WSN or "cyber-physical system") that can support the LISP router implementation.
+ 
+1. Exploit inherent LISP features, such as mobility, lifetime unique identity retainment and, in the future, multihoming over the inherently broadcast wireless communication medium, for IoT/IoE applications.
+2. Identify the hardware platform (examples are Raspberry Pi, Arduino or less powerful ARM-powered platforms provided by Texas Instruments, Microchip and others) that:
+   - Has already IPv6 protocol stack support and could potentially support other foundational protocols (e.g. the Routing Protocol for Low-Power and Lossy Networks (RFC6554))
+   - Possesses necessarily at least one wireless interface (e.g. IEEE 802.11 or 802.15.4 over 2.4 GHz, 900 MHz and/or 433 MHz ISM bands)
+3. Port the C language router implementation of OOR onto the chosen platform
+4. Not required but a big plus:
+Put together a small-scale wireless sensor network with any kind of sensing module as an example application  
+Consider renewable energy scavenging solutions for powering the platform (solar, ambient wireless, or other)
+
+**Technologies:** C
+
+**Skills:** Basic networking knowledge. Familiarity with Embedded Linux.
+
+**Mentor:** Albert Cabellos (acabello@ac.upc.edu)
+
 
 
