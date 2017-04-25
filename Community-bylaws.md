@@ -28,6 +28,6 @@ The current members of the PMC are (in alphabetical order):
 * Lorand Jakab
 * Albert Lopez
 * Fabio Maino
-* Alberto Rodriguez
+* Alberto Rodriguez-Natal
 
 The process to change the bylaws of the OOR community is as follows, the PMC will engage with the community the developers’ mailing list to discuss the procedures to update the bylaws and with a proposed mechanisms to do so. When the PMC feels that enough consensus is reached this document will be updated.
