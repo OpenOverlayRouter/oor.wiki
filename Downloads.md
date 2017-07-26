@@ -8,14 +8,11 @@ Get the .zip with the latest available release here
 
 ### OpenWrt
 
-Get the precompiled  package of OpenWrt with LISPmob in the following link:
+First of all you need and OpenWRT router with Chaos Calmer 15.05.1 installed. If you don't have OpenWRT installed in your router, you can check if your device is supported by OpenWRT in the following [link](https://wiki.openwrt.org/toh/start). This link contains the supported routers by OpenERT and the specific instructions for each one as well as the  supported release version..
 
-* [AR71XX routers](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/)
 
-Or you can install Open Overlay Router from ipk installing these files:
 
-* [oor_1.1-2_ar71xx.ipk] (http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/packages/oor_1.1-2_ar71xx.ipk)
-* [libzmq-nc_4.1.1-1_ar71xx.ipk](http://www.openoverlayrouter.org/downloads/OpenWrt/ar71xx/packages/packages/libzmq-nc_4.1.1-1_ar71xx.ipk) (dependence)
+
 
 There is also available an OpenWrt image pre-configured for easy home multihoming on certain router models. Multihoming enables bandwidth aggregation over several links and/or link backup. If you are interested, you can read all the details [[here| Easy Multihoming]]. 
 
