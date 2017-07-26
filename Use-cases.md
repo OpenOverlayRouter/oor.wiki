@@ -3,11 +3,11 @@ OpenOverlayRouter (OOR) allows users to easily deploy programmable overlay netwo
 
 * **Software Defined Networking**: The easiness of deployment and the capacity to be remotely programmed make OOR a valuable choice to serve as the data-plane for SDN networks. It allows bypassing the constrains of the physical underlying network to program policies directly in the instantiated overlay. Therefore, it enables flexible over-the-top solutions that reduce deployment complexity, costs and time. Moreover, due to its multi-platform support it can be used to offer a homogeneous control of the network despite the heterogeneous physical network beneath. Note that OOR is agnostic to the underlying networking equipment, which means that SDN networks enabled by OOR can be deployed both on top of SDN-aware hardware or over non-SDN legacy appliances. OOR support for home routers and mobile nodes, enables OOR to effectively achieve SDN deployments at the edge.
 
-       ![Overlay](http://openoverlayrouter.org/images/wiki/overlay3.png)
+     ![Overlay](http://openoverlayrouter.org/images/wiki/overlay3.png)
 
 * **Service Function Chaining**: OOR can be used out-of-the-box as the data-plane for SFC. It can process and forward traffic with different encapsulations, including those used for network services metadata. OOR nodes can be deployed at the edges of the Service Function path as well as hops within the path. On the other hand, OOR leverages on the LISP protocol which can be used as the control-plane protocol to resolve SFC mappings. Support for NSH headers is on the roadmap.
 
-       ![Service Function Chaining](http://openoverlayrouter.org/images/wiki/rtr3.png)
+     ![Service Function Chaining](http://openoverlayrouter.org/images/wiki/rtr3.png)
 
 * **Dynamic VPN provisioning**: OOR allows connecting remote sites over transit networks using different encapsulation technologies and dynamically managing these connections remotely. Security and encryption can be handled directly by OOR or can offloaded to a third party solution depending on the requirements of the deployment. OOR allows balancing of the tunnelled traffic and transparent migration of connections.
 
