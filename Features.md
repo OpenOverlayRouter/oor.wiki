@@ -17,6 +17,7 @@ OpenOverlayRouter supports the following features:
     * Mobility
     * NETCONF/YANG support
     * Multiple encapsulations (VXLAN-GPE, LISP)
+    * Vector Packet Processing (VPP) data plane
 
 OpenOverlayRouter has been tested and is interoperable with:
 
