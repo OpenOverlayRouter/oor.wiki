@@ -7,7 +7,7 @@
 * [[Use cases]]
 * [[Release notes]]
 * [[Downloads]]
-* [VPP support](https://github.com/OpenOverlayRouter/oor/blob/master/README.vpp.md)
+* [FD.io - VPP support](https://github.com/OpenOverlayRouter/oor/blob/master/README.vpp.md)
 * [[Beta network]]
 * [[Research]]
 
