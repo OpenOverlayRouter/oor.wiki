@@ -11,13 +11,15 @@ OpenOverlayRouter supports the following features:
     * Solicit-Map-Request
     * RLOC Probing
     * Multihoming
-    * Experimental NAT traversal (xTR & MN)
+    * Experimental NAT traversal (xTR , MN, RTR and MS)
     * Explicit Locator Path (ELPs)
     * Instance ID support
     * Mobility
     * NETCONF/YANG support
     * Multiple encapsulations (VXLAN-GPE, LISP)
     * Vector Packet Processing (VPP) data plane
+    * Quick creation of a VM with all prerequisites using Vagrant
+    * OOR as a container using Dockers
 
 OpenOverlayRouter has been tested and is interoperable with:
 
