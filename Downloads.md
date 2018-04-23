@@ -8,13 +8,13 @@ Get the .zip with the latest available release here
 
 # OpenWrt
 
-At this [link](http://www.openoverlayrouter.org/downloads/OpenWrt/1.2.0/) you can find Open Overlay Router packages precompiled for some of the most typical architectures of OpenWRT. If you don't find the package for your architecture, send us a mail with the architecture of your router and we will try to precompile it for you. 
-The packages are precompiled against OpenWRT Chaos Calmer 15.05.1. If you need to compile OpenWRT for another version, you can find the instructions on how to build OpenWRT [here](https://wiki.openwrt.org/doc/howtobuild/single.package)
+At this [link](http://www.openoverlayrouter.org/downloads/OpenWrt/1.2.1/) you can find Open Overlay Router packages precompiled for some of the most typical architectures of OpenWRT. If you don't find the package for your architecture, send us a mail with the architecture of your router and we will try to precompile it for you. 
+The packages are precompiled against OpenWRT LEDE 17.01. If you need to compile OpenWRT for another version, you can find the instructions on how to build OpenWRT [here](https://wiki.openwrt.org/doc/howtobuild/single.package)
 
 ### To install the package:
 
     SSH into the router
-    opkg install http://http://www.openoverlayrouter.org/downloads/OpenWrt/1.2.0/<package_name>
+    opkg install http://http://www.openoverlayrouter.org/downloads/OpenWrt/1.2.1/<package_name>
 
 Replace package_name with the name of the file associated with the architecture of your router
 
