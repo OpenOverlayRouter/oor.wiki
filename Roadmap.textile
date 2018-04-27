@@ -11,6 +11,7 @@ This is the OOR Open Roadmap for 2016, please feel free to express your opinion,
 |<.OpenStack|=. Implement support for OpenStack so OOR can be launched remotely and automatically. |
 |<. Advanced reachability algorithms |=. Implement the (more advanced) reachability algorithms discussed in "RFC6830":http://tools.ietf.org/html/rfc6830#section-6.3 |
 |<. DPDK Hardware-based perfromance |=. Implement a DPDK-based data-plane to enable line-rate forwarding speed. |
+|<. Increase line-rate forwarding spped |=. Evaluate technologies like DPDK, AF_PACKET, PF_RING or AF_XDP. |
 |<. Layer-2 Overlays |=. Currently OOR supports L3 overlays, with this we should also support L2 (Ethernet) overlays. |
 |<. Multi-encap suport |=. Provide support at the control and data-plane to support forwarding-decision of different encapsulations |
 
