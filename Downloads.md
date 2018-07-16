@@ -28,7 +28,7 @@ Configure the firewall of OpenWRT to accept traffic forwarding from WAN to LAN n
 
 Start or stop OOR using the following command: /etc/init.d/oor [start|stop]
 
-There is also available an OpenWrt image pre-configured for easy home multihoming on certain router models. Multihoming enables bandwidth aggregation over several links and/or link backup. If you are interested, you can read all the details [[here| Easy Multihoming]]. 
+There is also available an OpenWrt image pre-configured for easy home multihoming on certain router models. Multihoming enables bandwidth aggregation over several links and/or link backup. If you are interested, you can read all the details [[here| Easy Multihoming]].
 
 # Android
 
@@ -37,6 +37,27 @@ Open Overlay Router includes support for Android devices operating as LISP mobil
 OOR requires a device with Android 4.0 or higher. Please note that due to a bug on Android 4.4.0 and onwards,  OOR will not work properly in no rooted devices with Android 4.4.0, 4.4.1, 4.4.2 or 4.4.3. The bug was fixed on Android 4.4.4. To ease the installation process we strongly recommend installing OOR through Google Play (search for “open overlay router”), however you can also download a precompiled APK package file from the link below or compile the app from sources yourself. In any case, if you choose to install OOR without using Google Play, the device must be configured to allow the installation of packages from "unknown sources" (System Settings -> Security -> Device Administration)
 
 * [OOR App](http://www.openoverlayrouter.org/downloads/Android/OpenOverlayRouter-1.2.0.apk)
+
+**WARNING**
+
+The software is provided as is without any  warranty.
+Although the authors have attempted to find and correct any bugs in the free software application, the authors are not responsible for any damage or losses of any kind caused by the use or misuse of the application.
+
+# iOS
+
+Open Overlay Router includes support for Apple iOS devices operating as LISP mobile nodes (LISP-MN).
+The OOR iOS app supports the following features:
+* LISP supported as a MN
+* NAT-Traversal support
+* One single EID (IPv4 or IPv6) 
+* Handover
+* Multiple interfaces support in an active-backup fashion (no more than one interface used at once).
+
+The beta version of the application can only be obtained by invitation for tester users. If you want to participate in the test face of the application, send us an email to **maintainers (at) openoverlayrouter.org** with the subject “OOR for iOS app”.
+
+If you are an apple developer, you can also compile the application from source code. You can find the code an instructions to compile it [here](https://github.com/OpenOverlayRouter/oor/tree/apple/Apple).  
+
+OOR for iOS has been tested in iOS 11.3.1. 
 
 **WARNING**
 
