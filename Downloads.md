@@ -49,9 +49,9 @@ Open Overlay Router includes support for Apple iOS devices operating as LISP mob
 The OOR iOS app supports the following features:
 * LISP supported as a MN
 * NAT-Traversal support
-* One single EID (IPv4 or IPv6) 
 * Handover
 * Multiple interfaces support in an active-backup fashion (no more than one interface used at once).
+* IPv6 is not supported yet
 
 The beta version of the application can only be obtained by invitation for tester users. If you want to participate in the test face of the application, send us an email to **maintainers (at) openoverlayrouter.org** with the subject “OOR for iOS app”.
 
