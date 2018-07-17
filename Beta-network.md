@@ -3,7 +3,7 @@ http://www.lisp4.net/beta-network/). If you wish to do so, send us an email to *
 
 * Your full name
 * Geographical location of the intended deployment (we need to provision mapping service on Map-Servers topologically close to you)
-* The flavor of OOR that you wish to run (Linux, Android, OpenWrt)
+* The flavor of OOR that you wish to run (Linux, Android, iOS, OpenWrt)
     * If you choose Linux, please state the distribution you will use (for statistical purposes), and if you intend to run OOR in router mode with several devices behind it, or in mobile node mode
     * If you choose OpenWrt/Android, please state the make/model of the device that will run OOR (for statistical purposes)
 * The scenarios and use cases you are most interested in (e.g., multihoming, IPv6 transition, ingress traffic  engineering, just learning new tech, etc.)
