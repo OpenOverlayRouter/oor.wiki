@@ -2,7 +2,7 @@ LISP (Locator/Identifier Separation Protocol) is a new network protocol that aim
 
 With its very recent standardization into multiple IETF RFCs, the Locator/ID Separation Protocol has validated its momentum as an exciting new mechanism for enterprises, service providers and users to introduce new capabilities to their networks in one, common, simple architecture. The last few months, the OOR open-source project has grown from a pure LISP mobile node implementation (on Android phones) to a full-featured and fully-RFC-compliant LISP tunnel router implementation. In its latest version, the OOR’s significantly simplified and, yet, more robust user-space-only residing code base runs on Linux desktops, servers and embedded Linux OpenWrt routers and enables full IPv6 support, mobility, simplified multi-homing, virtual private networking and data center virtual machine mobility. Thanks to its inter-operability with reference LISP implementations (IOS, NX-OS), OOR opens the door for enthusiastic users, developers and the research community to explore the real-world behavior of the LISP within the Beta-Network, the largest public multi-company and multi-vendor network of more than 200 LISP-enabled networks spread in 20 different countries.
 
-The OOR community proposes these projects to the Google Summer of Code 2017 candidates.
+The OOR community proposes these projects to the Google Summer of Code 2019 candidates.
 
 ## Port OOR to OSX/Windows
 
@@ -48,11 +48,16 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 **Mentor:** Albert López (alopez@ac.upc.edu)
 
-## SDN Controller for the LISP experimental beta network
+## Confidentiality for OOR with Wireguard
 
-**Intro:** The LISP Beta Network (www.lisp4.net) is a multi-vendor worldwide experimental network with more than 200 participating institutions over more than 20 countries. The main goal of this project is to develop, following the Software-Defined Networking paradigm, an extension to a SDN controller to provision, monitor, troubleshoot and visualize the LISP BETA network from a central server. This will be done extending the open-source OpenDayLight SDN controller [https://www.opendaylight.org/](https://www.opendaylight.org/).
+**Intro:** Wireguard (https://www.wireguard.com/) is VPN implementation in the Linux Kernel 
 
-**Brief:** The objective of this project is to extend the OpenDayLight SDN controller with a module that helps to provision, monitor, troubleshoot and visualize the LISP BETA experimental network.
+
+The LISP Beta Network (www.lisp4.net) is a multi-vendor worldwide experimental network with more than 200 participating institutions over more than 20 countries. The main goal of this project is to develop, following the Software-Defined Networking paradigm, an extension to a SDN controller to provision, monitor, troubleshoot and visualize the LISP BETA network from a central server. This will be done extending the open-source OpenDayLight SDN controller [https://www.opendaylight.org/](https://www.opendaylight.org/).
+
+**Brief:** Currently, OOR cannot encrypt network traffic. The objective of this project is to integrate OOR with Wieguard, so that LISP data packets are encrypted when two or more OOR instances set up tunnels among them. 
+
+
 
 Develop a module for the OpenDayLight SDN controller to provision, troubleshoot, monitor and visualize the LISP Beta network:
    - Develop a southbound protocol (CLI) to connect with routers
@@ -60,26 +65,25 @@ Develop a module for the OpenDayLight SDN controller to provision, troubleshoot,
    - Develop a UI to visualize the information, for this consider NextUI
    - Develop the required logic to troubleshoot and monitor the network
 
-**Technologies:** C, JAVA
+**Technologies:** C, Linux kernel networking
 
-**Skills:** Basic networking knowledge. Familiar with software defined networking concepts.
+**Skills:** Basic networking knowledge. Familiar with Virtual Private Networks.
 
 **Mentors:** Jordi Paillissé (jpvilanova@gmail.com)
 
 ## Realizing the first Internet of Everything OOR Implementation
 
-**Intro:** In the upcoming era of ubiquitous cognition, the capability of gathering, procession and presenting vast amounts of data captured by spatially distributed sensors in an efficient and low-cost way is as essential as ever. Although a plethora of ultra-low cost and physically small sensors have been demonstrated, only few of these research efforts have managed to integrate these sensing modules with massive wireless sensor network (WSN) platforms or cyber-physical systems; a sine-qua-non step. The paradigm of the IoT/IoE, backed by machine-to-machine (M2M) communication functionality, involves the combination of Internet-connected embedded devices with Web-based services, so that these devices are universally an integral part of the Internet 
+**Intro:** In the upcoming era of ubiquitous cognition, the capability of gathering, procession and presenting vast amounts of data captured by spatially distributed sensors in an efficient and low-cost way is as essential as ever. Although a plethora of ultra-low cost and physically small sensors have been demonstrated, only few of these research efforts have managed to integrate these sensing modules with massive wireless sensor network (WSN) platforms or cyber-physical systems; a sine-qua-non step. The paradigm of the IoT/IoE, backed by machine-to-machine (M2M) communication functionality, involves the combination of Internet-connected embedded devices with Web-based services, so that these devices are universally an integral part of the Internet. 
 
 **Brief:** The objective of this project is to identify the least powerful, in terms of computational power and memory, hardware platform (e.g., WSN or "cyber-physical system") that can support the LISP router implementation.
  
 1. Exploit inherent LISP features, such as mobility, lifetime unique identity retainment and, in the future, multihoming over the inherently broadcast wireless communication medium, for IoT/IoE applications.
 2. Identify the hardware platform (examples are Raspberry Pi, Arduino or less powerful ARM-powered platforms provided by Texas Instruments, Microchip and others) that:
    - Has already IPv6 protocol stack support and could potentially support other foundational protocols (e.g. the Routing Protocol for Low-Power and Lossy Networks (RFC6554))
-   - Possesses necessarily at least one wireless interface (e.g. IEEE 802.11 or 802.15.4 over 2.4 GHz, 900 MHz and/or 433 MHz ISM bands)
+   - Possesses at least one wireless interface (e.g. IEEE 802.11 or 802.15.4 over 2.4 GHz, 900 MHz and/or 433 MHz ISM bands)
 3. Port the C language router implementation of OOR onto the chosen platform
 4. Not required but a big plus:
-Put together a small-scale wireless sensor network with any kind of sensing module as an example application  
-Consider renewable energy scavenging solutions for powering the platform (solar, ambient wireless, or other)
+Put together a small-scale wireless sensor network with any kind of sensing module as an example application. Consider renewable energy scavenging solutions for powering the platform (solar, ambient wireless, or other)
 
 **Technologies:** C
 
