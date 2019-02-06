@@ -22,9 +22,26 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 **Skills:** Basic networking knowledge. Familiar with Windows or OSX software development.
 
-**Mentor (OSX port):** Oriol Martí (oriol.mari@est.fib.upc.edu)
+**Mentor (OSX port):** Oriol Marí (oriol.mari@est.fib.upc.edu)
 
 **Mentor (Windows port):** Albert Cabellos (acabello@ac.upc.edu)
+
+## New features for Android and iOS implementations
+
+**Brief:**  OOR supports two smartphone OSes: Android and iOS. The ubiquity of these devices, and OOR's LISP Mobile Node implmentation, allow developing new services specially targeted for these devices, for example:
+- Multihoming, i.e. using both LTE and WiFi interfaces to send traffic at the same time and increase throughput
+- Select which applications use OOR and which don't (this feature is helpful for users)
+- Peer-to-peer networks, for example to directly send files between two smartphones
+
+Students will be required to pick an OS (Android or iOS) and a feature before starting. They can also propose an new feature. If so, please send a small description of your feature in your application email.
+
+**Technologies:** C, Java, Swift
+
+**Skills:** Basic networking knowledge. Familiar with Android or iOS software development.
+
+**Mentor (iOS):** Oriol Marí (oriol.mari@est.fib.upc.edu), Albert López (alopez@ac.upc.edu)
+
+**Mentor (Android):** Albert López (alopez@ac.upc.edu)
 
 ## Joining efforts with FRRouting
 
@@ -77,6 +94,3 @@ Put together a small-scale wireless sensor network with any kind of sensing modu
 **Skills:** Basic networking knowledge. Familiarity with Embedded Linux.
 
 **Mentor:** Albert Cabellos (acabello@ac.upc.edu)
-
-
-
