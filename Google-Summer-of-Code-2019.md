@@ -18,7 +18,7 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 4. A launch system is required for target OS, that should be coherent with the OS philosophy.
 5. Native graphical user interface for the target system is not required, but it will be a plus.
 
-**Technologies:** C
+**Technologies:** C, Java
 
 **Skills:** Basic networking knowledge. Familiar with Windows or OSX software development.
 
@@ -28,8 +28,8 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 ## New features for Android and iOS implementations
 
-**Brief:**  OOR supports two smartphone OSes: Android and iOS. The ubiquity of these devices, and OOR's LISP Mobile Node implmentation, allow developing new services specially targeted for these devices, for example:
-- Multihoming, i.e. using both LTE and WiFi interfaces to send traffic at the same time and increase throughput
+**Brief:**  OOR supports two smartphone OSes: Android and iOS. The ubiquity of these devices, and OOR's LISP Mobile Node implmentation allow developing new services specially targeted for these devices, for example:
+- Multihoming, i.e. using LTE and WiFi interfaces at the same time to send traffic and increase throughput
 - Select which applications use OOR and which don't (this feature is helpful for users)
 - Peer-to-peer networks, for example to directly send files between two smartphones
 
@@ -45,7 +45,7 @@ Students will be required to pick an OS (Android or iOS) and a feature before st
 
 ## Joining efforts with FRRouting
 
-**Brief:** FRRouting (https://frrouting.org/) is an open source routing protocol suite for Linux, that implements widely used protocols such as BGP, IS-IS or OSPF. The objective of this project is to integrate OOR with FRR either partially or completely, with the final goal of adding LISP support to FRR.
+**Brief:** FRRouting (https://frrouting.org/) is an open source routing protocol suite for Linux that implements widely used protocols such as BGP, IS-IS or OSPF. The objective of this project is to integrate OOR with FRR either partially or completely, with the final goal of adding LISP support to FRR.
 
 **Goals:**
 1. Study the structure of FRR code and which funcionalities it offers for OOR.
@@ -77,7 +77,7 @@ Students will be required to pick an OS (Android or iOS) and a feature before st
 
 ## Realizing the first Internet of Everything OOR Implementation
 
-**Intro:** In the upcoming era of ubiquitous cognition, the capability of gathering, procession and presenting vast amounts of data captured by spatially distributed sensors in an efficient and low-cost way is as essential as ever. Although a plethora of ultra-low cost and physically small sensors have been demonstrated, only few of these research efforts have managed to integrate these sensing modules with massive wireless sensor network (WSN) platforms or cyber-physical systems; a sine-qua-non step. The paradigm of the IoT/IoE, backed by machine-to-machine (M2M) communication functionality, involves the combination of Internet-connected embedded devices with Web-based services, so that these devices are universally an integral part of the Internet. 
+**Intro:** In the upcoming era of ubiquitous cognition, the capability of gathering, processing and presenting vast amounts of data captured by spatially distributed sensors in an efficient and low-cost way is as essential as ever. Although a plethora of ultra-low cost and physically small sensors have been demonstrated, only few of these research efforts have managed to integrate these sensing modules with massive wireless sensor network (WSN) platforms or cyber-physical systems; a sine-qua-non step. The paradigm of the IoT/IoE, backed by machine-to-machine (M2M) communication functionality, involves the combination of Internet-connected embedded devices with Web-based services, so that these devices are universally an integral part of the Internet. 
 
 **Brief:** The objective of this project is to identify the least powerful, in terms of computational power and memory, hardware platform (e.g., WSN or "cyber-physical system") that can support the LISP router implementation.
  
