@@ -26,9 +26,9 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 **Mentor (Windows port):** Albert Cabellos (acabello@ac.upc.edu)
 
-## Automatic testing for Open Overlay Router
+## FRRouting OOR integration
 
-**Brief:** The objective of this project is to design and implement an automatic tool or set of tools to test OOR.
+**Brief:** FRRouting (https://frrouting.org/) The objective of this project is to design and implement an automatic tool or set of tools to test OOR.
 1. Ideally, OOR testing covers two scenarios: software testing and networking testing. 
 2. Software testing should test the code itself, its formal correctness and error proneness. 
    - Test code must be developed and OOR code should be adapted to be test-aware.
@@ -50,20 +50,12 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 ## Confidentiality for OOR with Wireguard
 
-**Intro:** Wireguard (https://www.wireguard.com/) is VPN implementation in the Linux Kernel 
+**Intro:** Wireguard (https://www.wireguard.com/) is VPN implementation for the Linux Kernel which is simple and easy to use. It features state of the art cryptography and optimizations for high performance, among other.
 
-
-The LISP Beta Network (www.lisp4.net) is a multi-vendor worldwide experimental network with more than 200 participating institutions over more than 20 countries. The main goal of this project is to develop, following the Software-Defined Networking paradigm, an extension to a SDN controller to provision, monitor, troubleshoot and visualize the LISP BETA network from a central server. This will be done extending the open-source OpenDayLight SDN controller [https://www.opendaylight.org/](https://www.opendaylight.org/).
-
-**Brief:** Currently, OOR cannot encrypt network traffic. The objective of this project is to integrate OOR with Wieguard, so that LISP data packets are encrypted when two or more OOR instances set up tunnels among them. 
-
-
-
-Develop a module for the OpenDayLight SDN controller to provision, troubleshoot, monitor and visualize the LISP Beta network:
-   - Develop a southbound protocol (CLI) to connect with routers
-   - Develop a database within ODL to store the information, this can be done also extending the existing LISPFlowMappings OpenDayLight module
-   - Develop a UI to visualize the information, for this consider NextUI
-   - Develop the required logic to troubleshoot and monitor the network
+**Brief:** Currently, OOR cannot encrypt network traffic. The objective of this project is to integrate OOR with Wieguard, so that LISP data packets are encrypted when two or more OOR instances set up tunnels among them. This project consists of:
+- Getting familiar with Wireguard, especially its cryptokey routing table
+- Proposing an integration to send OOR data packets through a Wireguard interface
+- Implement and test the integration
 
 **Technologies:** C, Linux kernel networking
 
