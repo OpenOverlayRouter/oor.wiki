@@ -26,31 +26,26 @@ OOR is only supported on Linux-flavor systems (Linux, OpenWRT and Android). This
 
 **Mentor (Windows port):** Albert Cabellos (acabello@ac.upc.edu)
 
-## FRRouting OOR integration
+## Joining efforts with FRRouting
 
-**Brief:** FRRouting (https://frrouting.org/) The objective of this project is to design and implement an automatic tool or set of tools to test OOR.
-1. Ideally, OOR testing covers two scenarios: software testing and networking testing. 
-2. Software testing should test the code itself, its formal correctness and error proneness. 
-   - Test code must be developed and OOR code should be adapted to be test-aware.
-   - It is desirable to follow some unit testing alike approach, like the xUnit framework. 
-   - Existing unit testing frameworks for C like “Check” are encouraged to be used
-3. Networking testing refers to the behavior of OOR regarding LISP protocol
-   - OOR correct LISP operation must be tested by means of a test network.
-   - Different instances of OOR should be running on different devices, communications between each other and with other LISP devices must be established, and correct LISP behavior must be observed.
-   - Virtualization solutions for managing multiple OOR instances are encouraged. A solution like User-mode Linux should be deployed for testing purposes.
-   - Automatic test over the test network with automatic result gathering is required
-   - A centralized way of defining, configuring and operate the test network is desirable
-4. Students can focus on the test scenario they feel more confident about or more challenging, but a full test solution, covering both cases, is desirable.
+**Brief:** FRRouting (https://frrouting.org/) is an open source routing protocol suite for Linux, that implements widely used protocols such as BGP, IS-IS or OSPF. The objective of this project is to integrate OOR with FRR either partially or completely, with the final goal of adding LISP support to FRR.
+
+**Goals:**
+1. Study the structure of FRR code and which funcionalities it offers for OOR.
+2. Propose an integration plan, with the help of the mentor. Determine which functionality of OOR should be integrated: Map Server/Map Resolver, xTR, or both. 
+3. Perform the integration
+4. Test 
+5. Send a Pull Request to FRR.
 
 **Technologies:** C
 
-**Skills:** Basic networking knowledge. Familiar with unit testing frameworks. Familiar with virtualization solutions.
+**Skills:** Basic networking knowledge. 
 
 **Mentor:** Albert López (alopez@ac.upc.edu)
 
 ## Confidentiality for OOR with Wireguard
 
-**Intro:** Wireguard (https://www.wireguard.com/) is VPN implementation for the Linux Kernel which is simple and easy to use. It features state of the art cryptography and optimizations for high performance, among other.
+**Intro:** Wireguard (https://www.wireguard.com/) is a VPN implementation for the Linux Kernel which is simple and easy to use. It features state of the art cryptography and optimizations for high performance, among other.
 
 **Brief:** Currently, OOR cannot encrypt network traffic. The objective of this project is to integrate OOR with Wieguard, so that LISP data packets are encrypted when two or more OOR instances set up tunnels among them. This project consists of:
 - Getting familiar with Wireguard, especially its cryptokey routing table
