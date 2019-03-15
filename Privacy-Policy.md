@@ -3,7 +3,7 @@
 
 Effective date: March 01, 2019
 
-Universitat Politècnica de Catalunya ("us", "we", or "our") operates the Lisp Bets Network and OpenOverlayRouter mobile application (the "Service").
+Universitat Politècnica de Catalunya ("us", "we", or "our") operates the Lisp Beta Network and OpenOverlayRouter mobile application (the "Service").
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data. Our Privacy Policy for Universitat Politècnica de Catalunya is created with the help of the Free Privacy Policy website.
 
