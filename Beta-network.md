@@ -8,3 +8,5 @@ http://www.lisp4.net/beta-network/). If you wish to do so, send us an email to *
     * If you choose OpenWrt/Android, please state the make/model of the device that will run OOR (for statistical purposes)
 * The scenarios and use cases you are most interested in (e.g., multihoming, IPv6 transition, ingress traffic  engineering, just learning new tech, etc.)
 * How you learned about OOR and the Beta network
+
+By sending us a mail with this information, you are accepting our [[Privacy Policy]]
