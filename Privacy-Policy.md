@@ -1,9 +1,15 @@
 
-# Privacy Policy
+Effective date: March 15, 2019
 
-Effective date: March 01, 2019
+# Privacy Policy of OpenOverlayRouter client application
 
-Universitat Politècnica de Catalunya ("us", "we", or "our") operates the Lisp Beta Network and OpenOverlayRouter mobile application (the "Service").
+OpenOverlayRouter (OOR) is a tool that provides LISP connectivity to your device. To do that, the application registers the IP address of the selected interfaces to the Map Server indicated by the user. Hosts connected to the same mapping system can communicate to each other through LISP by requesting the network location to the mapping system.
+
+Neither Universitat Politècnica de Catalunya or CISCO Systems, Inc. ("us", "we", or "our"), maintainers of the OpenOverlayRouter software ("Service") collect any data from the users using the service.
+
+# Privacy Policy of LISP Beta Network
+
+Universitat Politècnica de Catalunya ("us", "we", or "our") operates the Lisp Beta Network(the "Service").
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data. Our Privacy Policy for Universitat Politècnica de Catalunya is created with the help of the Free Privacy Policy website.
 
@@ -85,4 +91,3 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 If you have any questions about this Privacy Policy, please contact us:
 
     By email: maintainers@openoverlayrouter.org
-
