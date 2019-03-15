@@ -3,7 +3,7 @@ Effective date: March 15, 2019
 
 # Privacy Policy of OpenOverlayRouter client application
 
-OpenOverlayRouter (OOR) is a tool that provides LISP connectivity to your device. To do that, the application registers the IP address of the selected interfaces to the Map Server indicated by the user. Hosts connected to the same mapping system can communicate to each other through LISP by requesting the network location to the mapping system.
+OpenOverlayRouter (OOR) is a tool that provides LISP connectivity to your device. To do that, the application registers the IP address of the selected interfaces to the Map Server indicated by the user. Hosts connected to the same mapping system can communicate to each other through LISP by requesting the network location of the desired EID to the mapping system.
 
 Neither Universitat Politècnica de Catalunya or CISCO Systems, Inc. ("us", "we", or "our"), maintainers of the OpenOverlayRouter software ("Service") collect any data from the users using the service.
 
