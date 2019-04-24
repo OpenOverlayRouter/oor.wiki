@@ -56,6 +56,10 @@ OpenOverlayRouter supports the following features:
     - Process mapping requests and forward them to DDT root nodes
     - Instance ID / VNI support
 
+* Others
+    - Quick creation of a VM with all prerequisites using Vagrant
+    - OOR as a container using Dockers
+
 OpenOverlayRouter has been tested and is interoperable with:
 
 * Cisco
