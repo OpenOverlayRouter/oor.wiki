@@ -12,6 +12,7 @@ OpenOverlayRouter supports the following features:
     * RLOC Probing
     * Multihoming
     * Experimental NAT traversal (xTR , MN, RTR and MS)
+    * DDT Support (DDT Node, MS and MR)
     * Explicit Locator Path (ELPs)
     * Instance ID support
     * Mobility
