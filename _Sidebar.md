@@ -5,7 +5,7 @@
 * [[Features]]
 * [[Roadmap]]
 * [[Use cases]]
-* [[Release notes]]
+* [Release notes](https://github.com/OpenOverlayRouter/oor/blob/master/RELEASE_NOTES.md)
 * [[Downloads]]
 * [FD.io - VPP support](https://github.com/OpenOverlayRouter/oor/blob/master/README.vpp.md)
 * [[Beta network]]
