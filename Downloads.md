@@ -10,8 +10,8 @@ Get the .zip with the latest available release here
 
 OpenOverlayRouter is officially available from OpenWrt repositories. To install the package:
 
-*opkg update
-*opkg install oor
+* opkg update
+* opkg install oor
  
 If you want to use the last version of OpenOverlayRouter, you can find at this [link](http://www.openoverlayrouter.org/downloads/OpenWrt/1.3.0/) OpenOverlayRouter packages precompiled for some of the most typical architectures of OpenWRT. If you don't find the package for your architecture, send us a mail with the architecture of your router and we will try to precompile it for you. 
 The packages are precompiled against OpenWRT 18.06. If you need to compile OpenWRT for another version, you can find the instructions on how to build OpenWRT [here](https://wiki.openwrt.org/doc/howtobuild/single.package)
