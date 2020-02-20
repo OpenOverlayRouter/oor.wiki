@@ -1,6 +1,6 @@
 ## What is OOR?
 
-Open Overlay Router (OOR, pronounced as double-O R) is an open-source implementation to create programmable overlay networks. OOR is a production quality and fully featured overlay router implementation, written in C, available for Linux, Android and OpenWRT and, open-sourced under the Apache 2.0 license.
+Open Overlay Router (OOR, pronounced as double-O R) is an open-source implementation to create programmable overlay networks. OOR is a production quality and fully featured overlay router implementation, written in C, available for Linux, Android, iOS and OpenWRT and, open-sourced under the Apache 2.0 license.
 
 OOR aims to be a key tool in SDN/NFV environments. OOR works with OpenDayLight to easily create programmable overlay services. By combining OOR and OpenDayLight [LISPFlowMappings module](https://wiki.opendaylight.org/view/OpenDaylight_Lisp_Flow_Mapping:Architecture), overlay networks can be configured and provisioned using NETCONF/YANG and controlled during run-time using the LISP control-plane. As an example, traffic can be steered on-the-fly through different OORs by only interfacing with ODL. Check more [use-cases](https://github.com/OpenOverlayRouter/oor/wiki/Use-cases) for OOR.
 
